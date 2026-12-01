@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 2487 >> stream
+BT
+/F2 20 Tf 1 0 0 1 50 750 Tm (ROHAN YADAV) Tj
+/F1 11 Tf 1 0 0 1 50 732 Tm (Aspiring Software Developer | Maharashtra, India) Tj
+/F1 9.5 Tf 1 0 0 1 50 716 Tm (GitHub: https://github.com/rohanyadav0309-ctrl) Tj
+/F1 9.5 Tf 1 0 0 1 50 703 Tm (LinkedIn: https://www.linkedin.com/in/rohan-yadav-portfolio) Tj
+/F2 12 Tf 1 0 0 1 50 674 Tm (PROFESSIONAL SUMMARY) Tj
+/F1 10 Tf 1 0 0 1 50 658 Tm (Third-year Computer Engineering student passionate about Software Development,) Tj
+/F1 10 Tf 1 0 0 1 50 645 Tm (Artificial Intelligence, Machine Learning, and Full-Stack Web Development.) Tj
+/F1 10 Tf 1 0 0 1 50 632 Tm (Focused on building intelligent, user-friendly applications that make a positive impact.) Tj
+/F2 12 Tf 1 0 0 1 50 604 Tm (EDUCATION) Tj
+/F2 10 Tf 1 0 0 1 50 588 Tm (Bachelor of Technology / Bachelor of Engineering \(B.Tech / B.E.\) - Computer Engineering) Tj
+/F1 10 Tf 1 0 0 1 50 574 Tm (Dnyanshree Institute of Engineering and Technology | Current Academic Year: Third Year) Tj
+/F2 12 Tf 1 0 0 1 50 546 Tm (FEATURED PROJECT: CAREERVECTOR AI) Tj
+/F2 10 Tf 1 0 0 1 50 530 Tm (AI-Powered Career Development Platform) Tj
+/F1 9.5 Tf 1 0 0 1 50 516 Tm (Tech Stack: Next.js, React.js, TypeScript, Tailwind CSS, Google Gemini API, Supabase, PostgreSQL) Tj
+/F1 9.5 Tf 1 0 0 1 50 500 Tm (- AI-Powered Career Recommendations & Career DNA Analysis) Tj
+/F1 9.5 Tf 1 0 0 1 50 487 Tm (- Skill Gap Analysis & Personalized Learning Roadmaps) Tj
+/F1 9.5 Tf 1 0 0 1 50 474 Tm (- AI Career Mentor & Career Readiness Scoring) Tj
+/F2 12 Tf 1 0 0 1 50 446 Tm (TECHNICAL SKILLS) Tj
+/F1 10 Tf 1 0 0 1 50 430 Tm (Languages: Python, C, Java, JavaScript, TypeScript) Tj
+/F1 10 Tf 1 0 0 1 50 416 Tm (Frontend: HTML, CSS, React.js, Next.js, Tailwind CSS) Tj
+/F1 10 Tf 1 0 0 1 50 402 Tm (Backend & Database: Supabase, PostgreSQL, SQLite) Tj
+/F1 10 Tf 1 0 0 1 50 388 Tm (AI & ML: Artificial Intelligence, Machine Learning Fundamentals, Google Gemini API, AI API Integration) Tj
+/F1 10 Tf 1 0 0 1 50 374 Tm (Tools: Git, GitHub, Vitest, Playwright, Zod) Tj
+/F2 12 Tf 1 0 0 1 50 346 Tm (CAREER INTERESTS & GOALS) Tj
+/F1 9.5 Tf 1 0 0 1 50 330 Tm (Interests: AI, Machine Learning, Full-Stack Web Development, Software Engineering, Problem Solving) Tj
+/F1 9.5 Tf 1 0 0 1 50 316 Tm (Goals: Become a professional Software Engineer, build innovative AI/ML apps, gain industry experience,) Tj
+/F1 9.5 Tf 1 0 0 1 50 303 Tm (contribute to real-world software projects, and continuously learn emerging technologies.) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+2934
+%%EOF

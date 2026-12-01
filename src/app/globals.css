@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-display: var(--font-display);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --desktop-bg: #f6f3e7;
+  --desktop-grid: #dfd9c4;
+  --window-bg: #faf7ec;
+  --olive-bar: #6d734e;
+  --olive-accordion: #a3aa7a;
+  --olive-pill: #777d59;
+  --orange-accent: #e8842c;
+  --peach-pill: #f2b06b;
+  --coral-close: #e86d6d;
+  --ink-border: #2d2d2a;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  background-color: var(--desktop-bg);
+  color: #3a3a36;
+  overflow-x: hidden;
+}
+
+/* Retro Graph-Paper Grid Background matching the reference design */
+.bg-graph-paper {
+  background-color: #f6f3e7;
+  background-image:
+    linear-gradient(to right, rgba(186, 179, 152, 0.42) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(186, 179, 152, 0.42) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Custom retro scrollbar inside OS windows */
+.retro-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.retro-scroll::-webkit-scrollbar-track {
+  background: #f0ece0;
+  border-left: 1px solid #d5cfb8;
+}
+
+.retro-scroll::-webkit-scrollbar-thumb {
+  background: #a3aa7a;
+  border-radius: 9999px;
+  border: 2px solid #f0ece0;
+}
+
+.retro-scroll::-webkit-scrollbar-thumb:hover {
+  background: #6d734e;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
